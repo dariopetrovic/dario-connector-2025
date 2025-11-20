@@ -1,0 +1,15 @@
+{
+  "name": "dario-connector",
+  "key": "dario-connector-key-new",
+  "description": "Short description of the connector",
+  "supportedRegions": [
+  "europe-west1.gcp"
+],
+  "integrationTypes": [
+  "psp",
+  "email"
+],
+  "creator": {
+    "email": "dario@example.com"
+  }
+}

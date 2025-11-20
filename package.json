@@ -1,0 +1,14 @@
+{
+  "name": "dario-connector-key-new",
+  "version": "1.0.0",
+  "description": "Short description of the connector",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest"
+  },
+  "keywords": ["commercetools", "connect", "connector"],
+  "author": "dario@example.com",
+  "license": "MIT"
+}
